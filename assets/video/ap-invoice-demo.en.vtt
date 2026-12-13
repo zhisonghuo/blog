@@ -1,0 +1,141 @@
+WEBVTT
+
+1
+00:00:00.910 --> 00:00:02.950
+An invoice lands in your inbox.
+
+2
+00:00:03.280 --> 00:00:04.600
+AI reads it.
+
+3
+00:00:04.750 --> 00:00:09.200
+The supplier, the order, every line, the GST.
+
+4
+00:00:09.420 --> 00:00:11.950
+Then it's checked against the purchase order.
+
+5
+00:00:12.230 --> 00:00:14.900
+Price. Quantity. Total.
+
+6
+00:00:15.070 --> 00:00:17.200
+And the bill is in Xero.
+
+7
+00:00:17.870 --> 00:00:19.600
+Fifty-eight seconds.
+
+8
+00:00:19.820 --> 00:00:21.800
+Nobody typed a thing.
+
+9
+00:00:24.040 --> 00:00:26.000
+The next one is different.
+
+10
+00:00:26.520 --> 00:00:29.000
+The price is higher than the order.
+
+11
+00:00:29.500 --> 00:00:31.600
+So everything stops.
+
+12
+00:00:32.150 --> 00:00:34.200
+A person decides.
+
+13
+00:00:35.930 --> 00:00:38.450
+The approver gets one card in Teams.
+
+14
+00:00:38.650 --> 00:00:42.200
+The invoice, the order, and the reason.
+
+15
+00:00:42.620 --> 00:00:44.900
+This rate increase was agreed.
+
+16
+00:00:45.220 --> 00:00:46.600
+Approve.
+
+17
+00:00:46.950 --> 00:00:49.400
+And the bill is in Xero.
+
+18
+00:00:51.120 --> 00:00:52.800
+Wrong GST?
+
+19
+00:00:53.180 --> 00:00:55.300
+That can't be approved at all.
+
+20
+00:00:55.740 --> 00:00:59.900
+AI writes to the supplier, and explains the problem.
+
+21
+00:01:00.560 --> 00:01:02.800
+But it never sends anything.
+
+22
+00:01:03.250 --> 00:01:04.800
+You do.
+
+23
+00:01:05.400 --> 00:01:07.700
+The same invoice, twice?
+
+24
+00:01:08.150 --> 00:01:09.900
+Rejected.
+
+25
+00:01:11.150 --> 00:01:13.200
+And every step is on record.
+
+26
+00:01:13.400 --> 00:01:16.900
+What was checked, who decided, and why.
+
+27
+00:01:19.110 --> 00:01:21.300
+Eight test invoices.
+
+28
+00:01:21.750 --> 00:01:23.500
+Eight correct results.
+
+29
+00:01:24.000 --> 00:01:28.100
+Built with Power Automate, Azure, and Copilot Studio.
+
+30
+00:01:28.330 --> 00:01:31.200
+Developed with an AI coding assistant,
+
+31
+00:01:31.410 --> 00:01:35.200
+and covered by 261 automated tests.
+
+32
+00:01:36.660 --> 00:01:38.100
+Same idea.
+
+33
+00:01:38.320 --> 00:01:40.000
+Your rules.
+
+34
+00:01:40.400 --> 00:01:43.300
+If your team still types invoices by hand,
+
+35
+00:01:43.530 --> 00:01:45.500
+let's talk.
