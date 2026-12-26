@@ -1,0 +1,109 @@
+WEBVTT
+
+1
+00:00:00.545 --> 00:00:03.223
+Customer enquiries arrive in a shared mailbox.
+
+2
+00:00:03.223 --> 00:00:06.991
+Somebody copies them into a list, replies get missed,
+
+3
+00:00:06.991 --> 00:00:10.010
+and the same customer appears twice.
+
+4
+00:00:11.455 --> 00:00:14.451
+This demo does it with Microsoft 365.
+
+5
+00:00:14.451 --> 00:00:19.580
+AI reads each email, and Power Automate keeps one record per enquiry.
+
+6
+00:00:19.580 --> 00:00:22.417
+The company and its customers are made up.
+
+7
+00:00:23.685 --> 00:00:26.227
+Emma asks about a lunch for sixty people.
+
+8
+00:00:26.227 --> 00:00:29.768
+A moment later there is a new enquiry, with the date,
+
+9
+00:00:29.768 --> 00:00:34.693
+the place, the budget, and a note that two guests can't eat nuts.
+
+10
+00:00:35.895 --> 00:00:38.256
+The team answers from Outlook, as always.
+
+11
+00:00:38.256 --> 00:00:42.954
+The flow sees the proposal and moves the same record to Proposal sent.
+
+12
+00:00:44.115 --> 00:00:47.111
+Emma says yes, and the enquiry is confirmed.
+
+13
+00:00:47.111 --> 00:00:49.540
+Three emails, one record.
+
+14
+00:00:51.705 --> 00:00:53.158
+Lucía writes in Spanish.
+
+15
+00:00:53.158 --> 00:00:57.448
+The list stays in English, and it shows that her budget is still missing.
+
+16
+00:00:59.765 --> 00:01:03.351
+This one is not a plain yes: Emma wants to come with more people.
+
+17
+00:01:03.351 --> 00:01:05.802
+So the flow stops and says why.
+
+18
+00:01:05.802 --> 00:01:10.001
+A person chooses Apply, and the new number is saved.
+
+19
+00:01:12.265 --> 00:01:16.804
+On weekday mornings, one message in Teams shows who is still waiting for an answer,
+
+20
+00:01:16.804 --> 00:01:19.142
+and which emails need a decision.
+
+21
+00:01:21.055 --> 00:01:25.640
+I tested it with twenty emails and compared every result with what I expected.
+
+22
+00:01:25.640 --> 00:01:30.383
+Seven enquiries, no duplicates, no differences.
+
+23
+00:01:32.595 --> 00:01:33.957
+The AI only reads.
+
+24
+00:01:33.957 --> 00:01:38.632
+Fixed rules decide what changes, and the flow never writes to a customer.
+
+25
+00:01:38.632 --> 00:01:42.740
+It handles about two emails a minute, which suits a small team.
+
+26
+00:01:44.305 --> 00:01:48.981
+If your team tracks enquiries, bookings or quote requests by hand,
+
+27
+00:01:48.981 --> 00:01:51.909
+this is a pattern we can adapt to your mailbox.
